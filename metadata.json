@@ -1,0 +1,8 @@
+{
+  "name": "Remix Apex Sports Club Court Booking System",
+  "description": "Java Swing, JDBC, and MySQL Badminton and Tennis Court Booking System with member registration, court scheduling, payments, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
